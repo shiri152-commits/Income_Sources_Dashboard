@@ -30,7 +30,6 @@ Reconciliation checks I applied:
 - B2B + B2C equals total income achieved
 - Average monthly income = total income / 12
 
-*(Edit the list above to match exactly what you added yourself.)*
 
 ## How to use
 
